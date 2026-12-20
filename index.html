@@ -1,152 +1,253 @@
-<!DOCTYPE html>
-<html lang="es">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>G&H Construcciones | Drywall, Estuco y Pintura</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <nav class="navbar">
-        <div class="container">
-            <a href="#" class="logo">G<span>&</span>H</a>
-            <ul class="nav-menu">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#servicios">Servicios</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
-                <li><a href="#contacto" class="btn-nav">Cotizar Proyecto</a></li>
-            </ul>
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      H &amp; G | Pintura, drywall y acabados profesionales en Colombia
+    </title>
+    <meta
+      name="description"
+      content="Cotiza pintura residencial y comercial, muros en drywall, cielos rasos y estucos decorativos con H &amp; G. Cuéntanos tu proyecto por WhatsApp."
+    />
+    <meta
+      property="og:title"
+      content="H &amp; G | Pintura y acabados profesionales"
+    />
+    <meta
+      property="og:description"
+      content="Pintura, drywall y estucos para tu hogar o negocio. Solicita una cotización personalizada."
+    />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://miguelangel213.github.io/Pagina-H-G-/img/portada.jpg"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="proyectos.js"></script>
+    <script defer src="main.js"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="wa" viewBox="0 0 32 32">
+        <path
+          d="M16 3.2c-7.1 0-12.9 5.6-12.9 12.6 0 2.4.7 4.8 2 6.8l-1.3 4.7 4.9-1.3c2.1 1.1 4.4 1.7 6.8 1.7h.1c7.1 0 12.9-5.6 12.9-12.6S23.1 3.2 16 3.2zm0 22.3h-.1c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-2.9.8.8-2.8-.2-.4c-1.2-1.7-1.8-3.6-1.8-5.6 0-5.7 4.7-10.3 10.5-10.3 2.8 0 5.4 1.1 7.4 3 2 1.9 3.1 4.5 3.1 7.2-.1 5.7-4.8 10.3-10.6 10.3zm5.8-7.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.5.5 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5-.2-.2-.4-.3-.7-.5z"
+        />
+      </symbol>
+    </svg>
+    <header>
+      <a class="logo" href="#inicio">H <i>&amp;</i> G</a>
+      <button
+        id="menu"
+        aria-expanded="false"
+        aria-controls="nav"
+        aria-label="Menú"
+      >
+        ☰
+      </button>
+      <nav id="nav">
+        <a href="#inicio" aria-current="location">Inicio</a
+        ><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a
+        ><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn outline top" data-wa
+        ><svg aria-hidden="true"><use href="#wa" /></svg>Cotizar</a
+      >
+    </header>
+    <main>
+      <section id="inicio">
+        <div class="back">
+          <img
+            src="img/interior.webp"
+            srcset="img/interior-sm.webp 900w, img/interior.webp 1920w"
+            sizes="100vw"
+            fetchpriority="high"
+            alt=""
+          />
         </div>
-    </nav>
-
-    <section id="inicio" class="hero">
-        <div class="hero-overlay-bg"></div>
-        <div class="hero-content">
-            <span class="eyebrow">Maestría y Calidad desde 2018</span>
-            <h1>La perfección está en<br>el <em>detalle final</em>.</h1>
-            <p>Transformamos muros en lienzos. Especialistas en Drywall, Pintura y Estucos decorativos con más de 4 años
-                de experiencia técnica.</p>
-            <div class="hero-btns">
-                <a href="#contacto" class="btn-primary">Iniciar Proyecto</a>
-                <a href="#servicios" class="btn-secondary">Nuestros Servicios</a>
-            </div>
+        <div class="intro">
+          <div class="label">Pintura y acabados profesionales</div>
+          <h1>
+            Transformamos espacios.<br /><em>Perfeccionamos cada detalle.</em>
+          </h1>
+          <p>
+            Especialistas en pintura, drywall y acabados que dan nueva vida a
+            tus espacios.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#contacto"
+              >Solicitar cotización <span>↗</span></a
+            ><a class="btn outline" href="#servicios"
+              >Explorar servicios <span>↓</span></a
+            >
+          </div>
         </div>
-    </section>
-
-    <section id="servicios" class="services">
-        <div class="container">
-            <div class="section-header">
-                <h2>Servicios Especializados</h2>
-                <p>Acabados de alto nivel para residencias y locales comerciales.</p>
-            </div>
-            <div class="services-grid">
-
-                <div class="service-card">
-                    <div class="service-img">
-                        <img src="Gemini_Generated_Image_ke423qke423qke42.png"
-                            alt="Drywall">
-                    </div>
-                    <div class="service-info">
-                        <div class="card-num">01</div>
-                        <h3>Sistemas Drywall</h3>
-                        <p>Instalación de cielos rasos, muros divisorios y figuras con iluminación LED integrada.</p>
-                    </div>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-img">
-                        <img src="Gemini_Generated_Image_np3dawnp3dawnp3d.png"
-                            alt="Pintura">
-                    </div>
-                    <div class="service-info">
-                        <div class="card-num">02</div>
-                        <h3>Pintura Profesional</h3>
-                        <p>Aplicación técnica con acabados impecables, protección de superficies y colores de tendencia.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="service-card">
-                    <div class="service-img">
-                        <img src="Gemini_Generated_Image_kcwt7qkcwt7qkcwt.png"
-                            alt="Estuco">
-                    </div>
-                    <div class="service-info">
-                        <div class="card-num">03</div>
-                        <h3>Estucos de Lujo</h3>
-                        <p>Maestría en Estucos: Acabados y Perfecciones de Lujo </p>
-                    </div>
-                </div>
-
-            </div>
+        <div class="controls">
+          <button aria-label="Interior anterior">←</button
+          ><button aria-label="Interior siguiente">→</button><output>01</output>
+          <div class="track"></div>
+          03
         </div>
-    </section>
-
-    <section id="nosotros" class="about">
-        <div class="container about-grid">
-            <div class="about-visual">
-                <div class="experience-badge">
-                    <strong>8+</strong>
-                    <span>Años de<br>Éxito</span>
-                </div>
+      </section>
+      <section id="servicios">
+        <h2>Nuestros servicios</h2>
+        <div class="grid">
+          <article>
+            <div class="photo">
+              <img
+                loading="lazy"
+                src="img/pintura.webp"
+                alt="Aplicación de pintura verde con rodillo"
+              />
             </div>
-            <div class="about-info">
-                <span class="tag">Sobre G&H</span>
-                <h2>Experiencia que genera confianza</h2>
-                <p>Nos especializamos en la etapa final de la construcción, donde la estética se encuentra con la
-                    técnica. Nuestro equipo garantiza limpieza, puntualidad y un acabado superior.</p>
-                <ul class="features">
-                    <li>✓ Personal altamente calificado</li>
-                    <li>✓ Materiales de marcas líderes</li>
-                    <li>✓ Supervisión constante en obra</li>
-                </ul>
+            <h3><small>01</small>Pintura profesional</h3>
+            <p>
+              Preparamos las superficies y aplicamos pintura en viviendas y
+              locales comerciales para lograr un color uniforme.
+            </p>
+            <a data-wa="Pintura profesional"
+              >Cotizar por WhatsApp <span>↗</span></a
+            >
+          </article>
+          <article>
+            <div class="photo">
+              <img
+                loading="lazy"
+                src="img/drywall.webp"
+                alt="Cielo raso con iluminación indirecta"
+              />
             </div>
+            <h3><small>02</small>Drywall y cielos rasos</h3>
+            <p>
+              Instalamos muros divisorios y cielos rasos en drywall, con diseños
+              que permiten integrar iluminación LED.
+            </p>
+            <a data-wa="Drywall y cielos rasos"
+              >Cotizar por WhatsApp <span>↗</span></a
+            >
+          </article>
+          <article>
+            <div class="photo">
+              <img
+                loading="lazy"
+                src="img/estuco.webp"
+                alt="Estuco con vetas en tonos piedra y oro"
+              />
+            </div>
+            <h3><small>03</small>Estucos y acabados decorativos</h3>
+            <p>
+              Alisamos y tratamos los muros antes de aplicar estucos lisos o
+              decorativos con la textura que elijas.
+            </p>
+            <a data-wa="Estucos y acabados decorativos"
+              >Cotizar por WhatsApp <span>↗</span></a
+            >
+          </article>
         </div>
-    </section>
-
-    <section id="contacto" class="contact">
-        <div class="container">
-            <div class="contact-box">
-                <div class="contact-text">
-                    <h2>Hablemos de tu obra</h2>
-                    <p>Solicita tu presupuesto sin compromiso. Atendemos proyectos en toda la región.</p>
-                    <div class="contact-details">
-                        <p><strong>WhatsApp:</strong> +57 324 3103764</p>
-                        <p><strong>Email:</strong> info@gyhconstrucciones.com</p>
-                    </div>
-                </div>
-                <form class="contact-form" name="contacto-gh" method="POST" data-netlify="true">
-                    <input type="text" name="nombre" placeholder="Tu Nombre" required>
-                    <input type="email" name="email" placeholder="Correo electrónico" required>
-                    <textarea name="mensaje" placeholder="Descripción del proyecto (ej: Pintura de apto 80m2)" rows="4" required></textarea>
-                    <button type="submit" class="btn-primary">Enviar Mensaje</button>
-                </form>
-            </div>
+        <p class="note">Imágenes ilustrativas generadas con IA.</p>
+      </section>
+      <section id="proyectos">
+        <h2>Nuestros proyectos</h2>
+        <p id="notice">
+          Galería de inspiración con fotografías de referencia de Unsplash. Las
+          obras de H &amp; G se mostrarán aquí cuando contemos con fotos
+          propias.
+        </p>
+        <div id="filters" role="group" aria-label="Filtrar por servicio"></div>
+        <div class="grid" id="gallery"></div>
+      </section>
+      <section id="nosotros" class="split">
+        <div class="photo">
+          <img
+            loading="lazy"
+            src="img/ventanal.webp"
+            alt="Detalle de la unión entre un muro blanco y el techo de madera"
+          />
         </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 G&H Construcciones. Diseñado para la excelencia.</p>
-    </footer>
-
-    <a class="whatsapp-float"
-        href="https://wa.me/573243103764?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20G%26H%20Construcciones."
-        target="_blank" rel="noopener noreferrer" aria-label="Escribenos por WhatsApp">
-        <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-            <path
-                d="M16 3.2c-7.1 0-12.9 5.6-12.9 12.6 0 2.4.7 4.8 2 6.8l-1.3 4.7 4.9-1.3c2.1 1.1 4.4 1.7 6.8 1.7h.1c7.1 0 12.9-5.6 12.9-12.6S23.1 3.2 16 3.2zm0 22.3h-.1c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-2.9.8.8-2.8-.2-.4c-1.2-1.7-1.8-3.6-1.8-5.6 0-5.7 4.7-10.3 10.5-10.3 2.8 0 5.4 1.1 7.4 3 2 1.9 3.1 4.5 3.1 7.2-.1 5.7-4.8 10.3-10.6 10.3zm5.8-7.7c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.5-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2.1-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.5.5 2 .7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.3.2-1.5-.2-.2-.4-.3-.7-.5z" />
-        </svg>
-        <span>WhatsApp</span>
-    </a>
-
-    <script src="script.js"></script>
-</body>
-
+        <div>
+          <div class="label">Sobre H &amp; G</div>
+          <h2>El valor de un gran trabajo está en los detalles.</h2>
+          <p>
+            En H &amp; G te acompañamos desde la elección del acabado hasta la
+            revisión final. Nos gusta entender cómo usas cada espacio y qué
+            quieres cambiar.
+          </p>
+          <p>
+            Antes de abrir la pintura, protegemos los pisos y muebles y
+            revisamos cada superficie. Durante el trabajo te contamos cómo
+            avanza la obra y resolvemos tus dudas directamente contigo.
+          </p>
+        </div>
+      </section>
+      <section id="proceso">
+        <h2>Cómo trabajamos</h2>
+        <ol class="grid">
+          <li>Cuéntanos tu proyecto.</li>
+          <li>Evaluamos tus necesidades.</li>
+          <li>Preparamos tu cotización.</li>
+          <li>Transformamos tu espacio.</li>
+        </ol>
+      </section>
+      <section id="contacto" class="split">
+        <div>
+          <div class="label">Contacto</div>
+          <h2>Tu próximo proyecto comienza aquí.</h2>
+          <a data-wa class="number"
+            ><svg aria-hidden="true"><use href="#wa" /></svg><b></b
+          ></a>
+        </div>
+        <form>
+          <label
+            >Nombre<input
+              name="nombre"
+              autocomplete="name"
+              required
+              maxlength="80"
+          /></label>
+          <label
+            >Servicio<select required name="servicio">
+              <option value="">Elige un servicio</option>
+              <option>Pintura profesional</option>
+              <option>Drywall y cielos rasos</option>
+              <option>Estucos y acabados decorativos</option>
+              <option>Varios servicios</option>
+            </select></label
+          >
+          <label
+            >Ubicación<input
+              name="ubicacion"
+              placeholder="Ciudad y barrio"
+              required
+              maxlength="120"
+          /></label>
+          <label
+            >Descripción del trabajo<textarea
+              name="descripcion"
+              placeholder="¿Qué quieres renovar?"
+              rows="3"
+              maxlength="800"
+              required
+            ></textarea>
+          </label>
+          <button class="btn">Continuar a WhatsApp <span>↗</span></button>
+          <p class="note">
+            Podrás revisar el mensaje en WhatsApp antes de enviarlo.
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>© H &amp; G <a href="#inicio">Volver al inicio ↑</a></footer>
+    <a data-wa class="float" aria-label="Escribir por WhatsApp"
+      ><svg aria-hidden="true"><use href="#wa" /></svg
+    ></a>
+    <dialog aria-labelledby="title">
+      <button class="close" aria-label="Cerrar">×</button><img alt="" />
+      <div class="caption">
+        <h3 id="title"></h3>
+        <p></p>
+        <button id="compare"></button>
+      </div>
+    </dialog>
+  </body>
 </html>
