@@ -26,13 +26,17 @@ const proyectos = [
 ];
 ```
 
-Omite la propiedad antes si solo tienes la foto final. Separa las fichas con comas. Usa Pintura, Drywall o Estucos para agrupar los filtros. Guarda y recarga. Al añadir la primera obra desaparecen las referencias de la galería. Conserva las fotos originales de portada porque el carrusel sigue usándolas.
+Omite la propiedad antes si solo tienes la foto final. Separa las fichas con comas. Usa Pintura, Drywall o Estucos para agrupar los filtros. Guarda y recarga. Al añadir la primera obra desaparecen las referencias de la galería. 
+## Navegación
 
-## Imágenes ilustrativas
+Usa la rueda, un deslizamiento vertical, las flechas del teclado o los botones inferiores. En móvil, desliza la galería horizontalmente. La opción de movimiento reducido del sistema elimina las animaciones.
 
-Las tarjetas de servicios usan versiones WebP de los tres PNG de Gemini del repositorio original. Las escenas de interiores son fotografías de Unsplash.
+## Recursos
 
-- [Interior y portada](https://images.unsplash.com/photo-1600607687939-ce8a6c25118c)
+La portada usa latas generadas con IA para ilustrar los servicios. Las fuentes Inter e Inter Tight se distribuyen con sus licencias OFL. Las fotografías de ejemplo proceden de Unsplash.
+
+- [Interior](https://images.unsplash.com/photo-1600607687939-ce8a6c25118c)
 - [Sala](https://images.unsplash.com/photo-1600210492486-724fe5c67fb0)
 - [Escalera](https://images.unsplash.com/photo-1600607687920-4e2a09cf159d)
-- [Ventanal](https://images.unsplash.com/photo-1600210492493-0946911123ea)
+
+El archivo HG-Interactivo.html es una instantánea autónoma. Para editar y publicar utiliza los archivos de este proyecto.
