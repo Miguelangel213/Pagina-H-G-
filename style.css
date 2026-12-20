@@ -150,7 +150,7 @@ html:not(.ready) :is(header, footer, #stage) {
   overflow: hidden;
 }
 .can {
-  background: url(img/latas.png) no-repeat;
+  background: url(img/latas.png?v=pincelada1) no-repeat;
 }
 .can:before,
 .line:before {
@@ -511,3 +511,4 @@ textarea {
 @media (max-width: 1080px) {
   html:not(.port) nav { gap: 1.6vw; font-size: 12px; }
 }
+.can:before{bottom:98.6%;width:max(1.3px,0.82%);background:#796b60}

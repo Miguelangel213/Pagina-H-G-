@@ -145,10 +145,10 @@ function render() {
   );
 }
 const crops = [
-  [319, 6, "#c88f6f"],
-  [935, 6, "#d58767"],
-  [319, 627, "#715849"],
-  [935, 627, "#ccbbaa"],
+  [340, 2, "#c88f6f"],
+  [909, 2, "#d58767"],
+  [343, 625, "#715849"],
+  [909, 625, "#ccbbaa"],
 ];
 function layout() {
   const W = innerWidth,
@@ -173,20 +173,20 @@ function layout() {
       ]
     : P
       ? [
-          [306, 165, 77],
-          [330, 326, 101],
-          [191, 233, 112],
-          [126, 392, 139],
+          [246, 163, 83],
+          [326, 336, 118],
+          [144, 224, 112],
+          [76, 357, 134],
           [302, 148, 104],
           [168, 298, 155],
           [204, 355, 165],
           [332, 210, 80],
         ]
       : [
-          [1050, 264, 179],
-          [1220, 620, 240],
-          [873, 428, 220],
-          [680, 780, 275],
+          [1060, 253, 182],
+          [1227, 615, 241],
+          [866, 434, 217],
+          [692, 776, 272],
           [1140, 118, 189],
           [510, 566, 324],
           [954, 425, 242],
@@ -195,7 +195,7 @@ function layout() {
   all(".can,.line").forEach((el, i) => {
     const [cx, by, size] = coords[i],
       w = size * S,
-      h = (w * 610) / 426,
+      h = i < 6 ? w * 619 / 508 : w * 610 / 426,
       top = by * Y - h;
     style(el, {
       left: px(cx * X - w / 2),
@@ -206,10 +206,10 @@ function layout() {
     el.style.setProperty("--ft", px(3000 - top + 58 * Y));
     if (i < 6) {
       const [x, y, color] = crops[[3, 1, 2, 0, 3, 0][i]],
-        k = w / 426;
+        k = w / 508;
       style(el, {
         backgroundSize: px(1254 * k),
-        backgroundPosition: px(-(x - 213) * k) + " " + px(-y * k),
+        backgroundPosition: px(-(x - 254) * k) + " " + px(-y * k),
         filter: i === 4 ? "blur(" + px(14 * S) + ")" : "none",
       });
       el.style.setProperty("--cord", color);
