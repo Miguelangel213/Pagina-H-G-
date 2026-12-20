@@ -40,3 +40,7 @@ La portada usa latas generadas con IA para ilustrar los servicios. Las fuentes I
 - [Escalera](https://images.unsplash.com/photo-1600607687920-4e2a09cf159d)
 
 El archivo HG-Interactivo.html es una instantánea autónoma. Para editar y publicar utiliza los archivos de este proyecto.
+
+## Vista previa en Visual Studio Code
+
+Abre la carpeta del proyecto. En **Terminal → Ejecutar tarea**, elige **H & G · Vista previa local**. Necesitas Python 3 para esta tarea. Abre [la vista previa](http://127.0.0.1:5517/) y recarga el navegador después de guardar los cambios. Para detener el servidor, pulsa Ctrl+C en esa terminal.
